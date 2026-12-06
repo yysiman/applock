@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SmartManager CN Feature</string>
+    <string name="xposed_desc">Hook SEC_FLOATING_FEATURE_SMARTMANAGER_CONFIG_PACKAGE_NAME 为 com.samsung.android.sm_cn</string>
+</resources>
